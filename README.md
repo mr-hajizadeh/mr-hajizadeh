@@ -38,20 +38,7 @@
 
 ### 🚀 Featured Projects
 
-- 🌤️ WeatherApp – Modern weather application using Kotlin and Jetpack Compose
-- 💰 Expense Tracker – Personal finance and expense management app
-- ✍️ UniSign – University attendance and signature management system
-
----
-
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
+- 💊 **Pill Reminder** – Smart medication reminder Android app built with Java, MVVM architecture, Room DB, and Foreground Service
 ---
 
 <p align="center">

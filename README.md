@@ -42,7 +42,7 @@
 
 - 🏫 **[UniSign – University Attendance System](https://github.com/mr-hajizadeh/UniSign-Android)**  
   A university attendance and digital signature management application built with Kotlin, Jetpack Compose, MVVM, Hilt, Paging 3, Retrofit, and DataStore.  
-  **Backend:** [UniSign-Backend](https://github.com/USERNAME/UniSign-Backend) – Python, Django, MySQL, JWT, Excel & PDF Processing.
+  **Backend:** [UniSign-Backend](https://github.com/mr-hajizadeh/UniSign-Backend) – Python, Django, MySQL, JWT, Excel & PDF Processing.
 
 - 🛒 **[Market – E-Commerce Application](https://github.com/mr-hajizadeh/market)**  
   A feature-rich Android shopping application built with Kotlin and MVVM, featuring OTP authentication, Neshan Maps, shopping cart, wallet, payment gateway, discounts, and order tracking.

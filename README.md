@@ -38,8 +38,17 @@
 
 ### 🚀 Featured Projects
 
-- 💊 **Pill Reminder** – Smart medication reminder Android app built with Java, MVVM architecture, Room DB, and Foreground Service
----
+#### 📱 Android Applications
+
+- 🏫 **[UniSign – University Attendance System](https://github.com/mr-hajizadeh/UniSign-Android)**  
+  A university attendance and digital signature management application built with Kotlin, Jetpack Compose, MVVM, Hilt, Paging 3, Retrofit, and DataStore.  
+  **Backend:** [UniSign-Backend](https://github.com/USERNAME/UniSign-Backend) – Python, Django, MySQL, JWT, Excel & PDF Processing.
+
+- 🛒 **[Market – E-Commerce Application](https://github.com/mr-hajizadeh/market)**  
+  A feature-rich Android shopping application built with Kotlin and MVVM, featuring OTP authentication, Neshan Maps, shopping cart, wallet, payment gateway, discounts, and order tracking.
+
+- 💊 **[Pill Reminder](https://github.com/mr-hajizadeh/PillReminder)**  
+  A smart medication reminder application built with Java, MVVM, Room Database, AlarmManager, BroadcastReceiver, and Foreground Services, featuring scheduled notifications and medication management.
 
 <p align="center">
   <i>"Code. Learn. Build. Repeat."</i>
